@@ -1,0 +1,34 @@
+{
+  "name": "clinicqueue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live queue and doctor-status system for clinics",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node server/main.ts",
+    "dev": "node --watch server/main.ts",
+    "build": "node tools/build-web.ts",
+    "watch:web": "node tools/build-web.ts --watch",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "test": "node --test --test-concurrency=1 tests/",
+    "seed": "node tools/seed-demo.ts --fresh"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/static": "^11.0.0",
+    "@fastify/websocket": "^11.3.8",
+    "fastify": "^5.12.8",
+    "preact": "^11.2.0",
+    "qrcode-generator": "^2.0.4",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@types/node": "^26.6.11",
+    "@types/web-push": "^3.6.4",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.9.3"
+  }
+}

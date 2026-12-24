@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ClinicQueue — know your wait before you leave home</title>
+  <meta name="description" content="Live doctor status and waiting time for local clinics. Take a token from home, get alerts when your turn is near." />
+  <meta name="theme-color" content="#f6f2ea" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="ClinicQueue" />
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/app.css?v=__BUILD__" />
+  <script type="importmap">
+    {
+      "imports": {
+        "preact": "/vendor/preact.mjs",
+        "preact/hooks": "/vendor/hooks.mjs",
+        "preact/jsx-runtime": "/vendor/jsxRuntime.mjs",
+        "qrcode-generator": "/vendor/qrcode.mjs"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>Please turn on JavaScript to use ClinicQueue.</noscript>
+  <script type="module" src="/js/main.js?v=__BUILD__"></script>
+</body>
+</html>
