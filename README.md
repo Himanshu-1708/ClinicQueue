@@ -15,6 +15,8 @@ a waiting-room TV.
 
 The complete workflow in 4 minutes, without sound. Reception, doctor, TV and the patient's phone are shown side by side:
 
+https://github.com/user-attachments/assets/d7cab715-5fc4-41ff-9981-100e881f5cab
+
 Download: [clinicqueue-demo.mp4](docs/clinicqueue-demo.mp4?raw=true) (6 MB)
 
 ## What it does
